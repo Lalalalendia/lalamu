@@ -1,7 +1,7 @@
 {
   "chaptera_upstream_commit": "15e4fad546569daa5fff62cd1df5671f4637267c",
-  "github_run_id": "47871607312",
-  "github_sha": "a99d6a33b3945191a91bb05e353320c66add3924",
+  "github_run_id": "48107360988",
+  "github_sha": "200d6904054144b5d28255be7081522366936b61",
   "iterations": 160,
   "outcome_counts": {
     "non-interesting": 160
